@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Nukak - Una Mirada Más Allá del Conflicto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <!-- Logo only -->
+            <img src="imag/logonukak.png" alt="Logo Nukak" class="loader-logo">
+        </div>
+    </div>
+
+    <header>
+        <div class="logo-container">
+            <img src="imag/Logo.png" alt="Logo Nukak" class="logo-img">
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li>
+                    <button class="nav-btn" onclick="window.location.href='musica.html'">
+                        <div class="icon-circle"><i class="fa-solid fa-music"></i></div>
+                        <span class="nav-text">Música</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-btn" onclick="window.location.href='cultura.html'">
+                        <div class="icon-circle"><i class="fa-solid fa-users"></i></div>
+                        <span class="nav-text">Cultura</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-btn" onclick="window.location.href='territorios.html'">
+                        <div class="icon-circle"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <span class="nav-text">Territorios</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-btn" onclick="window.location.href='cosmologia.html'">
+                        <div class="icon-circle"><i class="fa-solid fa-infinity"></i></div>
+                        <span class="nav-text">Cosmología</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-btn" onclick="window.location.href='pintura.html'">
+                        <div class="icon-circle"><i class="fa-solid fa-face-smile"></i></div>
+                        <span class="nav-text">Pintura facial</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-btn">
+                        <div class="icon-circle"><i class="fa-solid fa-video"></i></div>
+                        <span class="nav-text">Videos</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-image">
+                <img src="imag/Nukak-02.jpg" alt="Cultura Nukak" class="main-image">
+            </div>
+            <div class="hero-content">
+                <h1 class="animate-on-scroll">NO<br>NOS<br>CONOCES</h1>
+                <div class="intro-text animate-on-scroll delay-100">
+                    <p class="placeholder-text">MUCHO TEXTOOOO</p>
+                    <p class="objective-text">
+                        Visibilizar la cultura Nukak a nivel nacional con nuestro proyecto Nukak: una mirada más allá
+                        del conflicto.
+                    </p>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <i class="fa-solid fa-chevron-down" id="scrollBtn"></i>
+            </div>
+        </section>
+
+        <section class="map-section" id="mapa">
+            <!-- Pantalla Inicial -->
+            <div class="map-wrapper">
+                <div class="map-text-section">
+                    estamos en colombia
+                    <div class="map-hint">
+                        (haz clic en el mapa)
+                        <svg width="60" height="30" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            class="wavy-arrow">
+                            <path d="M5,15 Q12,5 20,15 T35,15 T50,15" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" fill="none" />
+                            <path d="M42,7 L52,15 L42,23" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" fill="none" />
+                        </svg>
+                    </div>
+                </div>
+                <!-- Asegúrate de tener tu imagen 'mapacolombia.svg' en la misma carpeta o adecúa la ruta -->
+                <img src="imag/Mapa_de_Colombia_(relieve).svg" alt="Mapa de Colombia" class="mapa-colombia"
+                    id="mapaColombia" title="Haz clic para ver más">
+            </div>
+
+            <!-- Pantalla Completa que aparece al hacer clic (Guaviare) -->
+            <!-- Se asume que 'mapanukak.jpg' está en la misma carpeta para que se renderice al fondo -->
+            <div class="overlay" id="overlayMap">
+                <!-- Botón para cerrar la imagen global si se desea -->
+                <button class="btn-cerrar" id="btnCerrar" title="Cerrar">&times;</button>
+
+                <div class="overlay-content">
+                    <div class="overlay-text">ubicados actualmente en el guaviare</div>
+                    <button class="btn-explorar" id="btnExplorar"
+                        onclick="window.location.href='territorios.html'">explorar</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="selva-section">
+            <div class="content-box animate-on-scroll">
+                <h2>La Selva Nukak</h2>
+                <p>
+                    La selva es el hogar de los Nukak, su fuente de vida y conocimiento.
+                    En ella encuentran todo lo que necesitan para vivir en armonía con la naturaleza.
+                </p>
+            </div>
+        </section>
+
+        <section class="support-section">
+            <div class="support-container">
+                <!-- Card 1: Revista -->
+                <a href="indexcompra.html" class="support-card animate-on-scroll delay-100">
+                    <img src="imag/portadarevista.jpg.jpeg" alt="Revista Nukak" class="card-img">
+                    <div class="card-content">
+                        <h3>Revista: Una Mirada Más Allá</h3>
+                        <p>Adquiere nuestra edición especial.</p>
+                    </div>
+                </a>
+
+                <!-- Card 2: Juego -->
+                <a href="game.html" class="support-card animate-on-scroll delay-200">
+                    <img src="imag/portadajuegotemporal.png" alt="Juego Nukak" class="card-img">
+                    <div class="card-content">
+                        <h3>Juego de Supervivencia</h3>
+                        <p>Explora y aprende sobreviviendo en la selva.</p>
+                    </div>
+                </a>
+
+                <!-- Card 3: Alianzas -->
+                <a href="#" class="support-card animate-on-scroll delay-300">
+                    <div class="icon-container">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Alianzas Institucionales</h3>
+                        <p>ONGs, Universidades y Entidades: únanse a nuestra causa.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="home.js"></script>
+</body>
+
+</html>

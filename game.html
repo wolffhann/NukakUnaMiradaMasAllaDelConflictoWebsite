@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora como un Nukak – Experiencia Interactiva</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+
+    <!-- ===== HOJAS ANIMADAS — cada una con clase y animación individual ===== -->
+    <img class="leaf-img hoja1" src="imag/hoja1.png" alt="">
+    <img class="leaf-img hoja2" src="imag/hoja2.png" alt="">
+    <img class="leaf-img hoja3" src="imag/hoja3.png" alt="">
+    <img class="leaf-img hoja4" src="imag/hoja4.png" alt="">
+    <img class="leaf-img hoja5" src="imag/hoja5.png" alt="">
+    <img class="leaf-img hoja6" src="imag/hoja6.png" alt="">
+    <img class="leaf-img hoja7" src="imag/hoja7.png" alt="">
+    <img class="leaf-img hoja8" src="imag/hoja8.png" alt="">
+    <img class="leaf-img hoja9" src="imag/hoja9.png" alt="">
+    <img class="leaf-img hoja10" src="imag/hoja10.png" alt="">
+    <img class="leaf-img hoja11" src="imag/hoja11.png" alt="">
+    <img class="leaf-img hoja12" src="imag/hoja12.png" alt="">
+    <img class="leaf-img hoja13" src="imag/hoja13.png" alt="">
+    <img class="leaf-img hoja14" src="imag/hoja14.png" alt="">
+    <img class="leaf-img hoja15" src="imag/hoja15.png" alt="">
+    <img class="leaf-img hoja16" src="imag/hoja16.png" alt="">
+    <img class="leaf-img hoja17" src="imag/hoja17.png" alt="">
+    <img class="leaf-img hoja18" src="imag/hoja18.png" alt="">
+
+    <!-- ===== BANDA SUPERIOR ===== -->
+    <div class="game-header-banner">
+        <span class="banner-icon"></span>
+        <h2>Experiencia Cultural Interactiva · Pueblo Nukak</h2>
+        <span class="banner-icon">🌿</span>
+    </div>
+
+    <!-- ===== WIDGET LATERAL PUBLICIDAD ===== -->
+    <a href="indexcompra.html" class="side-ad-widget">
+        <span class="side-ad-label">Apoya el proyecto</span>
+        <div class="side-ad-image-container">
+            <img src="imag/portadarevistatemporal.png" alt="Portada Revista Nukak" class="side-ad-img">
+        </div>
+        <div class="side-ad-content">
+            <h3>Revista Nukak</h3>
+            <p>Descubre más contenido exclusivo</p>
+            <span class="side-ad-btn">Leer ahora ▶</span>
+        </div>
+    </a>
+
+    <!-- ===== INTRO ===== -->
+    <div class="container intro-container" id="intro-section">
+        <span class="deco-line"></span>
+        <p class="game-subtitle">Experiencia Interactiva</p>
+        <h1>Nukak: Cultura en Movimiento</h1>
+
+        <p class="intro">
+            Los Nukak son una comunidad indígena nómada del Amazonas colombiano.
+            Su cultura se basa en el movimiento constante por la selva, la caza, la recolección y una profunda conexión
+            con la naturaleza.
+        </p>
+
+        <div class="gold-divider"></div>
+
+        <p>
+            Este proyecto busca visibilizar su historia, costumbres y rutas de vida de forma interactiva, no desde el
+            conflicto, sino desde su identidad cultural viva.
+        </p>
+
+        <p class="project">
+            🎮 En esta experiencia interactiva vivirás un viaje como un joven Nukak, tomando decisiones ancestrales.
+            Además, exploramos un modelo de monetización educativa mediante contenido premium cultural.
+        </p>
+
+        <button class="start-btn" onclick="startGame()">Iniciar experiencia interactiva</button>
+    </div>
+
+    <!-- ===== JUEGO ===== -->
+    <div id="game-container" style="display: none;">
+        <div id="game">
+            <h1 id="title"></h1>
+            <p id="text"></p>
+            <div id="choices"></div>
+            <p id="coins">Nukak Coins: 0</p>
+        </div>
+        <div id="progressBar">
+            <div id="progressFill"></div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>

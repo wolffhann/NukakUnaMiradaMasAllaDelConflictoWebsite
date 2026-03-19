@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NUKAK – Más Allá del Conflicto | Revista Física Edición Especial</title>
+    <meta name="description"
+        content="Adquiere la revista física NUKAK: Una mirada a la cultura de la tribu Nukak más allá del conflicto. Edición especial impresa en papel premium.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="venta.css" />
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Ediciones<strong>Nukak</strong></span>
+            </div>
+            <nav class="topbar-nav">
+                <a href="#comprar" id="btn-nav-comprar">Comprar ahora</a>
+                <a href="#resenas">Reseñas</a>
+                <a href="#contenido">Contenido</a>
+            </nav>
+            <div class="topbar-cart" id="cart-icon" title="Ver carrito">
+                🛒 <span class="cart-badge" id="cart-count">0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Edición Especial Coleccionable</p>
+            <h1 class="hero-title">NUKAK</h1>
+            <h2 class="hero-subtitle">Más Allá del Conflicto</h2>
+            <p class="hero-desc">Una mirada profunda y humana a la cultura, cosmovisión y resistencia de la tribu Nukak
+                del Amazonas colombiano.</p>
+            <a href="#comprar" class="btn-hero">Ver oferta <span class="arrow">→</span></a>
+        </div>
+        <div class="hero-image-wrap">
+            <div class="magazine-float">
+                <img src="imag/portadarevistatemporal.png" alt="Portada de la revista NUKAK – Más Allá del Conflicto"
+                    class="magazine-img" id="mag-hero" />
+                <div class="magazine-shadow"></div>
+                <div class="badge-new">¡Nuevo!</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+        <div class="trust-item"><span class="trust-icon">🚚</span><span>Envío gratis a toda Colombia</span></div>
+        <div class="trust-item"><span class="trust-icon">🔒</span><span>Pago 100 % seguro</span></div>
+        <div class="trust-item"><span class="trust-icon">📦</span><span>Papel premium 200 g/m²</span></div>
+        <div class="trust-item"><span class="trust-icon">⭐</span><span>4.9 / 5 — 312 compradores</span></div>
+    </div>
+
+    <!-- MAIN PRODUCT SECTION -->
+    <main class="product-section" id="comprar">
+        <div class="product-gallery">
+            <div class="gallery-thumbnails">
+                <img src="imag/portadarevistatemporal.png" alt="Portada" class="thumb active"
+                    data-full="imag/portadarevistatemporal.png" id="thumb-0" tabindex="0" />
+                <div class="thumb thumb-interior" data-full="imag/portadarevistatemporal.png" id="thumb-1" tabindex="0"
+                    aria-label="Vista interior 1">
+                    <span class="thumb-label">Interior p.12</span>
+                </div>
+                <div class="thumb thumb-interior2" data-full="imag/portadarevistatemporal.png" id="thumb-2" tabindex="0"
+                    aria-label="Vista interior 2">
+                    <span class="thumb-label">Interior p.34</span>
+                </div>
+                <div class="thumb thumb-back" data-full="imag/portadarevistatemporal.png" id="thumb-3" tabindex="0"
+                    aria-label="Contraportada">
+                    <span class="thumb-label">Contraportada</span>
+                </div>
+            </div>
+            <div class="gallery-main">
+                <img src="imag/portadarevistatemporal.png" alt="Revista NUKAK" class="main-img" id="main-gallery-img" />
+                <div class="gallery-zoom-hint">🔍 Pasa el cursor para ampliar</div>
+                <div class="gallery-zoom-lens" id="zoom-lens"></div>
+                <div class="gallery-zoom-result" id="zoom-result"></div>
+            </div>
+        </div>
+
+        <div class="product-info">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb">Inicio › Libros y revistas › Cultura & Etnografía › <strong>NUKAK</strong></div>
+
+            <!-- Rating -->
+            <div class="rating-row">
+                <span class="stars" aria-label="4.9 de 5 estrellas">★★★★★</span>
+                <span class="rating-num">4.9</span>
+                <a href="#resenas" class="rating-link">(312 reseñas)</a>
+                <span class="sold-badge">+500 vendidos</span>
+            </div>
+
+            <h1 class="product-title">Revista NUKAK – <em>Más Allá del Conflicto</em></h1>
+            <p class="product-edition">Edición Especial Impresa · Serie: Pueblos Originarios de Colombia</p>
+
+            <!-- Price block -->
+            <div class="price-block">
+                <div class="price-original">$ 85.000</div>
+                <div class="price-main" id="price-display">$ 72.900</div>
+                <div class="price-tag">15 % OFF</div>
+            </div>
+            <p class="price-note">En <span class="green">6 cuotas sin interés</span> de <strong>$ 12.150</strong></p>
+            <p class="price-shipping">🚚 <span class="green">Envío gratis</span> — Llega en 3–5 días hábiles</p>
+
+            <!-- Stock indicator -->
+            <div class="stock-bar-wrap">
+                <div class="stock-label">⚡ ¡Solo quedan <strong id="stock-num">23</strong> unidades!</div>
+                <div class="stock-bar-bg">
+                    <div class="stock-bar-fill" id="stock-fill"></div>
+                </div>
+            </div>
+
+            <!-- Quantity -->
+            <div class="qty-row">
+                <span class="qty-label">Cantidad:</span>
+                <button class="qty-btn" id="qty-minus" aria-label="Reducir cantidad">−</button>
+                <span class="qty-val" id="qty-val">1</span>
+                <button class="qty-btn" id="qty-plus" aria-label="Aumentar cantidad">+</button>
+            </div>
+
+            <!-- CTA Buttons -->
+            <button class="btn-buy" id="btn-buy">Comprar ahora</button>
+            <button class="btn-cart" id="btn-cart">🛒 Añadir al carrito</button>
+            <button class="btn-wish" id="btn-wish" title="Agregar a favoritos">♡ Guardar</button>
+
+            <!-- Guarantees -->
+            <div class="guarantees">
+                <div class="guarantee-item"><span class="g-icon">🔄</span>
+                    <div><strong>Devolución fácil</strong><br>30 días para cambios</div>
+                </div>
+                <div class="guarantee-item"><span class="g-icon">🛡️</span>
+                    <div><strong>Compra protegida</strong><br>Tu dinero está seguro</div>
+                </div>
+                <div class="guarantee-item"><span class="g-icon">📩</span>
+                    <div><strong>Envío garantizado</strong><br>O te devolvemos tu plata</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- CONTENT SECTION -->
+    <section class="content-section" id="contenido">
+        <div class="section-header">
+            <h2>¿Qué encontrarás en esta revista?</h2>
+            <p>48 páginas de periodismo cultural profundo, fotografía documental y etnografía accesible</p>
+        </div>
+        <div class="content-grid">
+            <div class="content-card" data-delay="0">
+                <div class="card-icon">🌿</div>
+                <h3>Cosmovisión Nukak</h3>
+                <p>Su relación sagrada con la selva, los rituales de cacería y los mitos de origen del pueblo nómada más
+                    libre de Colombia.</p>
+            </div>
+            <div class="content-card" data-delay="1">
+                <div class="card-icon">📸</div>
+                <h3>Fotografía documental</h3>
+                <p>Más de 60 fotografías tomadas en el Guaviare y el Vaupés. Imágenes inéditas de su vida cotidiana,
+                    infancia y ceremonias.</p>
+            </div>
+            <div class="content-card" data-delay="2">
+                <div class="card-icon">✍️</div>
+                <h3>Voces propias</h3>
+                <p>Testimonios directos de líderes Nukak, translated con respeto. Sus palabras sobre el territorio, la
+                    paz y el futuro.</p>
+            </div>
+            <div class="content-card" data-delay="3">
+                <div class="card-icon">🗺️</div>
+                <h3>Contexto histórico</h3>
+                <p>40 años de desplazamiento forzado analizados sin sensacionalismo. Una narrativa que humaniza más allá
+                    del conflicto armado.</p>
+            </div>
+            <div class="content-card" data-delay="4">
+                <div class="card-icon">🎨</div>
+                <h3>Arte e ilustración</h3>
+                <p>Ilustraciones exclusivas de artistas colombianos que reinterpretan los motivos gráficos y la
+                    iconografía de la cerámica Nukak.</p>
+            </div>
+            <div class="content-card" data-delay="5">
+                <div class="card-icon">📖</div>
+                <h3>Glosario & bibliografía</h3>
+                <p>Términos en lengua Nukak-Makú, fuentes académicas y directorio de organizaciones que trabajan por su
+                    protección.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECS -->
+    <section class="specs-section">
+        <div class="section-header">
+            <h2>Características del producto</h2>
+        </div>
+        <div class="specs-table-wrap">
+            <table class="specs-table">
+                <tbody>
+                    <tr>
+                        <th>Formato</th>
+                        <td>Revista física impresa</td>
+                    </tr>
+                    <tr>
+                        <th>Páginas</th>
+                        <td>48 páginas a color</td>
+                    </tr>
+                    <tr>
+                        <th>Papel interior</th>
+                        <td>Couché 150 g/m² con acabado mate</td>
+                    </tr>
+                    <tr>
+                        <th>Portada</th>
+                        <td>Cartón 300 g/m² con barniz UV selectivo</td>
+                    </tr>
+                    <tr>
+                        <th>Dimensiones</th>
+                        <td>21 × 28 cm (formato A4 apaisado)</td>
+                    </tr>
+                    <tr>
+                        <th>Idioma</th>
+                        <td>Español / fragmentos en Nukak-Makú</td>
+                    </tr>
+                    <tr>
+                        <th>Edición</th>
+                        <td>Numerada y limitada — 1.000 ejemplares</td>
+                    </tr>
+                    <tr>
+                        <th>ISBN</th>
+                        <td>978-958-XXXX-XX-X</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews-section" id="resenas">
+        <div class="section-header">
+            <h2>Lo que dicen quienes la tienen</h2>
+            <div class="global-rating">
+                <div class="big-star-num">4.9</div>
+                <div>
+                    <div class="big-stars">★★★★★</div>
+                    <div class="big-total">312 calificaciones</div>
+                </div>
+            </div>
+            <div class="rating-bars">
+                <div class="rbar"><span>5 ★</span>
+                    <div class="rbar-bg">
+                        <div class="rbar-fill" style="width:91%"></div>
+                    </div><span>91%</span>
+                </div>
+                <div class="rbar"><span>4 ★</span>
+                    <div class="rbar-bg">
+                        <div class="rbar-fill" style="width:6%"></div>
+                    </div><span>6%</span>
+                </div>
+                <div class="rbar"><span>3 ★</span>
+                    <div class="rbar-bg">
+                        <div class="rbar-fill" style="width:2%"></div>
+                    </div><span>2%</span>
+                </div>
+                <div class="rbar"><span>2 ★</span>
+                    <div class="rbar-bg">
+                        <div class="rbar-fill" style="width:1%"></div>
+                    </div><span>1%</span>
+                </div>
+                <div class="rbar"><span>1 ★</span>
+                    <div class="rbar-bg">
+                        <div class="rbar-fill" style="width:0%"></div>
+                    </div><span>0%</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="reviews-grid">
+            <article class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">LM</div>
+                    <div>
+                        <div class="review-name">Laura M. — Bogotá</div>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                    <div class="review-verified">✔ Compra verificada</div>
+                </div>
+                <h4 class="review-title">"Me cambió la perspectiva por completo"</h4>
+                <p class="review-text">Llegó perfectamente empacada. El papel es realmente premium y las fotos son
+                    impresionantes. Me senté a leerla un domingo y no la pude soltar. Entendí muchísimo sobre los Nukak
+                    que los medios nunca muestran. Absolutamente recomendada.</p>
+                <div class="review-helpful">¿Te fue útil? <button class="help-btn" id="helpful-0">👍 Sí (47)</button>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar" style="background:#8B1A1A;">CR</div>
+                    <div>
+                        <div class="review-name">Carlos R. — Medellín</div>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                    <div class="review-verified">✔ Compra verificada</div>
+                </div>
+                <h4 class="review-title">"Periodismo cultural de primer nivel"</h4>
+                <p class="review-text">Soy antropólogo y quedé gratamente sorprendido con el rigor académico en un
+                    formato tan accesible. La usan en mi cátedra ahora. El precio es justo para la calidad que se
+                    recibe.</p>
+                <div class="review-helpful">¿Te fue útil? <button class="help-btn" id="helpful-1">👍 Sí (32)</button>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar" style="background:#6B3A2A;">VS</div>
+                    <div>
+                        <div class="review-name">Valentina S. — Cali</div>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                    <div class="review-verified">✔ Compra verificada</div>
+                </div>
+                <h4 class="review-title">"Un regalo perfecto y significativo"</h4>
+                <p class="review-text">La regalé a mi papá que es amante de la fotografía y de la historia colombiana.
+                    Quedó encantado. La portada es hermosa y se siente como un objeto de colección. El envío fue
+                    rapidísimo. ¡La voy a pedir de nuevo para mí!</p>
+                <div class="review-helpful">¿Te fue útil? <button class="help-btn" id="helpful-2">👍 Sí (28)</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- URGENCY SECTION -->
+    <section class="urgency-section" id="urgencia">
+        <div class="urgency-inner">
+            <div class="urgency-text">
+                <h2>🔥 Edición limitada: solo 1.000 ejemplares</h2>
+                <p>Una vez agotados, no habrá reimpresión. Cada ejemplar tiene su número de edición impreso a mano.</p>
+                <div class="countdown-wrap">
+                    <p class="countdown-label">La oferta del 15 % termina en:</p>
+                    <div class="countdown" id="countdown">
+                        <div class="cd-block"><span id="cd-h">--</span><small>horas</small></div>
+                        <div class="cd-sep">:</div>
+                        <div class="cd-block"><span id="cd-m">--</span><small>min</small></div>
+                        <div class="cd-sep">:</div>
+                        <div class="cd-block"><span id="cd-s">--</span><small>seg</small></div>
+                    </div>
+                </div>
+            </div>
+            <div class="urgency-cta">
+                <div class="urgency-price">$ 72.900</div>
+                <a href="#comprar" class="btn-urgency">¡La quiero ahora!</a>
+                <p class="urgency-ship">🚚 Envío gratis · 🔒 Pago seguro</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Ediciones<strong>Nukak</strong></span>
+                <p>Cultura, identidad y memoria de los pueblos originarios de Colombia.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Atención al cliente</h4>
+                <a href="#">Preguntas frecuentes</a>
+                <a href="#">Política de devoluciones</a>
+                <a href="#">Contacto</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Términos y condiciones</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">⚖️ Defensa al consumidor</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Ediciones Nukak · Hecho con ❤ en Colombia · Todos los derechos reservados</p>
+            <div class="payment-icons">
+                <span class="pay-icon">💳 Visa</span>
+                <span class="pay-icon">💳 Mastercard</span>
+                <span class="pay-icon">🏦 PSE</span>
+                <span class="pay-icon">💵 Efecty</span>
+                <span class="pay-icon">🤝 Baloto</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY BUY BAR -->
+    <div class="sticky-bar" id="sticky-bar">
+        <div class="sticky-bar-inner">
+            <img src="imag/portadarevistatemporal.png" alt="NUKAK" class="sticky-img" />
+            <div class="sticky-info">
+                <span class="sticky-title">Revista NUKAK – Más Allá del Conflicto</span>
+                <span class="sticky-price">$ 72.900 <small class="sticky-old">$ 85.000</small></span>
+            </div>
+            <button class="btn-sticky" id="btn-sticky">Comprar ahora</button>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <button class="modal-close" id="modal-close" aria-label="Cerrar">✕</button>
+            <div class="modal-icon">🛒</div>
+            <h2 id="modal-title" class="modal-title">¡Producto añadido!</h2>
+            <p>Revista NUKAK agregada al carrito.</p>
+            <div class="modal-total">Total (carrito): <strong id="modal-qty-text">1 unidad — $ 72.900</strong></div>
+            <div class="modal-actions">
+                <button class="btn-modal-continue" id="modal-continue">Seguir comprando</button>
+                <button class="btn-modal-buy" id="modal-buy">Ir a pagar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
