@@ -434,6 +434,33 @@ body {
     .image-wrapper {
         height: 300px;
     }
+
+    .zones-grid {
+        flex-direction: column;
+    }
+
+    .zone-card {
+        height: 280px;
+        min-width: unset;
+        width: 100%;
+    }
+
+    .content-section {
+        padding: 5rem 5%;
+    }
+
+    .zones-container {
+        padding: 4rem 5%;
+    }
+
+    .map-gallery {
+        padding: 4rem 5%;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
 }
 
 /* Audio Control Container */
@@ -460,8 +487,13 @@ body {
 }
 
 @keyframes fadeInOut {
-    0% { opacity: 0.5; }
-    100% { opacity: 1; }
+    0% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
 }
 
 /* Audio Toggle Button */
@@ -495,11 +527,47 @@ body {
 
 @media (max-width: 968px) {
     .audio-control-container {
-        position: absolute;
-        top: 200px;
-        left: 50%;
-        transform: translateX(-50%);
-        right: auto;
-        flex-direction: column;
+        position: fixed;
+        top: auto;
+        bottom: 20px;
+        right: 20px;
+        left: auto;
+        transform: none;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .audio-hintText {
+        font-size: 0.8rem;
+        padding: 6px 10px;
+    }
+
+    .audio-toggle-btn {
+        width: 48px;
+        height: 48px;
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .zones-container h2,
+    .map-gallery h2 {
+        font-size: 2rem;
+    }
+
+    .text-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .audio-hintText {
+        display: none;
     }
 }
