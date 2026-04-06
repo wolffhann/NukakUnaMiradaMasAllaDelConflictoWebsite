@@ -1,0 +1,311 @@
+/* =============================================
+   TERA HOUSE - ESTILOS INSTITUCIONALES 
+   Este archivo sobreescribe la atmósfera oscura 
+   de venta.css para dar la vibra luminosa, pop, 
+   humana y colorida de Casa Editorial Tera House.
+   ============================================= */
+
+:root {
+    /* Identidad de Color Tera House */
+    --th-azul:       #72C4D2; /* Azul Cielo */
+    --th-violeta:    #A55BA4; /* Violeta Púrpura */
+    --th-naranja:    #FAA63E; /* Naranja Cálido */
+    --th-verde:      #6CBE45; /* Verde Lima */
+    --th-rojo:       #E82944; /* Rojo Coral */
+    --th-blanco:     #FFFFFF; /* Blanco */
+    --th-negro:      #231F20; /* Negro */
+
+    /* Mapeo contra las variables originales de venta.css */
+    --verde-oscuro:   var(--th-verde);
+    --verde-medio:    #5aa638;
+    --verde-claro:    #82cf59;
+    --rojo:           var(--th-rojo);
+    --rojo-oscuro:    #c42139;
+    --rojo-brillante: #fb4762;
+    --dorado:         var(--th-naranja);
+    --dorado-claro:   #ffbe6e;
+    
+    /* Inversión a Modo Claro/Vibrante */
+    --crema:          var(--th-blanco);
+    --crema-oscura:   #f4f6f8; /* Un gris muuuy suave */
+    --crema-profunda: #e2e8ef;
+    --marron:         var(--th-violeta);
+    --marron-oscuro:  var(--th-negro);
+    --negro:          var(--th-negro);
+    
+    --text:           var(--th-negro);
+    --text-suave:     #5e626b;
+    --green-ok:       var(--th-verde);
+    --white:          var(--th-blanco);
+
+    --font: 'DM Sans', sans-serif;
+    
+    /* Ajustes estructurales de la estética */
+    --radio:    16px;
+    --radio-lg: 24px;
+    --sombra:   0 8px 30px rgba(35, 31, 32, .08);
+    --sombra-lg:0 20px 60px rgba(35, 31, 32, .12);
+}
+
+/* Base modifications */
+body {
+    background: var(--th-blanco);
+    color: var(--th-negro);
+    font-family: var(--font);
+}
+
+/* ================== TOP BAR ================== */
+.topbar {
+    background: var(--th-blanco);
+    color: var(--th-negro);
+    border-bottom: 2px solid var(--th-naranja);
+    box-shadow: var(--sombra);
+}
+.topbar-logo { color: var(--th-negro); }
+.logo-icon-img { display: inline-block; filter: none !important; }
+.logo-text strong { color: var(--th-violeta); font-weight: 800; }
+.topbar-nav a { color: var(--text-suave); font-weight: 500; }
+.topbar-nav a:hover, .topbar-nav #btn-nav-comprar {
+    color: var(--th-rojo);
+    border-bottom-color: var(--th-rojo);
+}
+.topbar-cart { color: var(--th-negro); }
+.topbar-cart:hover { background: rgba(0,0,0,.04); }
+.cart-badge { background: var(--th-rojo); color: var(--th-blanco); }
+
+/* ================== HERO ================== */
+.hero {
+    background: 
+        radial-gradient(circle at right top, rgba(165, 91, 164, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at left bottom, rgba(114, 196, 210, 0.18) 0%, transparent 40%),
+        var(--th-blanco);
+    color: var(--th-negro);
+    border-bottom: 3px solid var(--crema-profunda);
+    min-height: 85vh;
+}
+.hero::before { display: none; } /* Quitamos la textura estilo tierra */
+.hero::after { display: none; } /* Quitamos la línea de opacidad */
+
+.hero-title {
+    color: var(--th-negro);
+    text-shadow: none;
+    font-weight: 800;
+}
+.hero-subtitle {
+    color: var(--th-rojo);
+    font-style: normal;
+    font-weight: 800;
+}
+.hero-desc {
+    color: var(--text-suave);
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+.hero-eyebrow {
+    color: var(--th-violeta);
+    font-weight: 800;
+}
+.hero-eyebrow::before, .hero-eyebrow::after {
+    background: var(--th-violeta);
+}
+
+.btn-hero {
+    background: linear-gradient(135deg, var(--th-rojo) 0%, var(--th-naranja) 100%);
+    box-shadow: 0 8px 24px rgba(232, 41, 68, 0.3);
+    color: var(--th-blanco);
+    border-radius: 50px;
+    font-weight: 800;
+}
+.btn-hero:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(250, 166, 62, 0.4);
+}
+
+/* ================== MAGAZINE ================== */
+.magazine-img {
+    box-shadow: var(--sombra-lg);
+    border: 1px solid rgba(0,0,0,.04);
+}
+.magazine-shadow {
+    background: rgba(35, 31, 32, .15);
+    filter: blur(20px);
+}
+.badge-new {
+    background: linear-gradient(135deg, var(--th-violeta), var(--th-azul));
+    box-shadow: 0 4px 14px rgba(165, 91, 164, .4);
+    border: none;
+    font-weight: 800;
+}
+
+/* ================== TRUST BAR ================== */
+.trust-bar {
+    background: var(--th-verde);
+    border-top: none;
+    border-bottom: none;
+}
+.trust-item { color: var(--th-negro); font-weight: 800; }
+.trust-icon { color: var(--th-negro); }
+
+/* ================== PRODUCT INFO ================== */
+.gallery-main {
+    background: var(--th-blanco);
+    border: 2px solid var(--crema-profunda);
+    box-shadow: var(--sombra-lg);
+}
+.thumb {
+    background: var(--th-blanco);
+    border: 2px solid var(--crema-profunda);
+    color: var(--text-suave);
+    border-radius: var(--radio);
+}
+.thumb-interior { background: linear-gradient(135deg, #f0f0f0, #e0e0e0); }
+.thumb-interior2 { background: linear-gradient(135deg, #e0e0e0, #d0d0d0); }
+.thumb-back { background: var(--th-negro); color: var(--th-blanco); }
+
+.thumb.active {
+    border-color: var(--th-naranja);
+    box-shadow: 0 0 0 3px rgba(250, 166, 62, .2);
+}
+
+.product-title { color: var(--th-negro); font-weight: 800; }
+.product-title em { color: var(--th-violeta); font-style: normal; }
+.product-edition { font-weight: 500; color: var(--text-suave); }
+
+.price-main { color: var(--th-rojo); font-weight: 800; }
+.price-tag {
+    background: linear-gradient(135deg, var(--th-naranja), var(--th-rojo));
+    box-shadow: 0 4px 12px rgba(232, 41, 68, 0.3);
+    border-radius: 8px;
+    animation: none;
+}
+.sold-badge {
+    background: rgba(114, 196, 210, 0.15); /* Azul cielo clarito */
+    color: var(--th-azul);
+    border: 1px solid rgba(114, 196, 210, 0.3);
+}
+
+.stock-bar-fill {
+    background: linear-gradient(90deg, var(--th-violeta), var(--th-azul));
+}
+.stock-label strong { color: var(--th-rojo); }
+
+/* Botones Product Info */
+.btn-buy {
+    background: linear-gradient(135deg, var(--th-rojo) 0%, var(--th-naranja) 100%);
+    box-shadow: 0 6px 24px rgba(232, 41, 68, .3);
+    animation: none;
+}
+.btn-buy:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(250, 166, 62, .4);
+}
+.btn-cart {
+    border-color: var(--th-azul);
+    color: var(--th-azul);
+}
+.btn-cart:hover {
+    background: var(--th-azul);
+    color: var(--th-blanco);
+}
+.qty-btn { background: var(--crema-oscura); color: var(--th-negro); border: none; }
+.qty-btn:hover { background: var(--th-violeta); color: var(--th-blanco); }
+
+/* ================== CONTENT GRID ================== */
+.section-header h2 { color: var(--th-negro); font-weight: 800; }
+.section-header p { font-weight: 500; color: var(--text-suave); }
+.content-section { background: var(--crema-oscura); }
+.content-disclaimer { 
+    background: var(--th-blanco);
+    border-left: 4px solid var(--th-naranja);
+    color: var(--text-suave);
+    font-weight: 500;
+}
+.content-card {
+    background: var(--th-blanco);
+    box-shadow: var(--sombra);
+    border: none;
+    border-top: 4px solid var(--th-azul);
+    border-radius: var(--radio-lg);
+}
+.content-card:nth-child(1) { border-top-color: var(--th-verde); }
+.content-card:nth-child(2) { border-top-color: var(--th-naranja); }
+.content-card:nth-child(3) { border-top-color: var(--th-rojo); }
+.content-card:nth-child(4) { border-top-color: var(--th-violeta); }
+
+.content-card h3 { color: var(--th-negro); font-weight: 800; }
+.content-card p { color: var(--text-suave); font-weight: 500; }
+
+/* ================== SPECS ================== */
+.specs-section { background: var(--th-blanco); }
+.specs-table th {
+    background: var(--crema-oscura);
+    color: var(--th-negro);
+    font-weight: 800;
+}
+.specs-table td { color: var(--text-suave); font-weight: 500; }
+.specs-table tr:hover td { background: rgba(114, 196, 210, 0.05); }
+
+/* ================== REVIEWS ================== */
+.reviews-section {
+    background: radial-gradient(circle at center, var(--crema-oscura) 0%, var(--th-blanco) 100%);
+}
+.review-card {
+    background: var(--th-blanco);
+    box-shadow: var(--sombra);
+    border: 1px solid var(--crema-profunda);
+    border-radius: var(--radio-lg);
+}
+.review-avatar { background: var(--th-azul); color: var(--th-blanco); font-weight: 800; }
+.review-title { color: var(--th-negro); font-weight: 800; }
+.review-text { font-weight: 500; color: var(--text-suave); }
+.help-btn { border: 1px solid var(--crema-profunda); color: var(--text-suave); font-weight: 500;}
+.help-btn:hover { border-color: var(--th-verde); color: var(--th-verde); }
+
+/* ================== URGENCIA ================== */
+.urgency-section {
+    background: var(--th-negro);
+    color: var(--th-blanco);
+}
+.urgency-inner { border: 2px solid var(--th-naranja); background: rgba(255,255,255,0.02); }
+.urgency-text h2 { color: var(--th-naranja); }
+.countdown { border: 2px solid rgba(255,255,255,0.1); background: rgba(0,0,0,0.5); }
+.btn-urgency {
+    background: linear-gradient(135deg, var(--th-naranja), var(--th-rojo));
+    color: var(--th-blanco);
+    font-weight: 800;
+    box-shadow: 0 4px 15px rgba(232, 41, 68, 0.3);
+}
+
+/* ================== FOOTER ================== */
+.footer {
+    background: var(--th-negro);
+    color: rgba(255,255,255,0.7);
+    border-top: none;
+}
+.footer-brand .logo-text { color: var(--th-blanco); }
+.footer-brand .logo-text strong { color: var(--th-naranja); }
+.footer-brand p { font-weight: 500; }
+.footer-links h4 { color: var(--th-blanco); font-weight: 800; }
+.footer-links a { font-weight: 500; }
+.footer-links a:hover { color: var(--th-azul); }
+
+/* ================== STICKY BAR ================== */
+.sticky-bar { 
+    background: var(--th-blanco); 
+    box-shadow: 0 -4px 20px rgba(0,0,0,.1); 
+    border-top: 2px solid var(--th-naranja); 
+}
+.sticky-title { color: var(--th-negro); font-weight: 800; }
+.sticky-price { color: var(--th-rojo); font-weight: 800; }
+.btn-sticky { background: var(--th-rojo); color: var(--th-blanco); font-weight: 800; border-radius: 50px;}
+
+/* ================== MODAL ================== */
+.modal-box {
+    background: var(--th-blanco);
+    border-radius: var(--radio-lg);
+}
+.modal-title { color: var(--th-negro); font-weight: 800; }
+.btn-modal-continue { border-color: var(--th-violeta); color: var(--th-violeta); }
+.btn-modal-continue:hover { background: var(--th-violeta); color: var(--th-blanco); }
+.btn-modal-buy { background: var(--th-naranja); color: var(--th-blanco); font-weight: 800;}
+.btn-modal-buy:hover { background: var(--th-rojo); }

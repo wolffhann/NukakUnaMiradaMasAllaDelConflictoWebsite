@@ -11,7 +11,6 @@
 <body>
 
     <!-- ===== HOJAS ANIMADAS — cada una con clase y animación individual ===== -->
-    <img class="leaf-img hoja1" src="imag/hoja1.png" alt="">
     <img class="leaf-img hoja2" src="imag/hoja2.png" alt="">
     <img class="leaf-img hoja3" src="imag/hoja3.png" alt="">
     <img class="leaf-img hoja4" src="imag/hoja4.png" alt="">
@@ -30,64 +29,72 @@
     <img class="leaf-img hoja17" src="imag/hoja17.png" alt="">
     <img class="leaf-img hoja18" src="imag/hoja18.png" alt="">
 
-    <!-- ===== BANDA SUPERIOR ===== -->
-    <div class="game-header-banner">
-        <span class="banner-icon"></span>
-        <h2>Experiencia Cultural Interactiva · Pueblo Nukak</h2>
-        <span class="banner-icon">🌿</span>
-    </div>
-
-    <!-- ===== WIDGET LATERAL PUBLICIDAD ===== -->
-    <a href="indexcompra.html" class="side-ad-widget">
-        <span class="side-ad-label">Apoya el proyecto</span>
-        <div class="side-ad-image-container">
-            <img src="imag/portadarevistatemporal.png" alt="Portada Revista Nukak" class="side-ad-img">
-        </div>
-        <div class="side-ad-content">
-            <h3>Revista Nukak</h3>
-            <p>Descubre más contenido exclusivo</p>
-            <span class="side-ad-btn">Leer ahora ▶</span>
-        </div>
+    <!-- ===== LOGO SUPERIOR (Fuera de la barra) ===== -->
+    <a href="index.html" class="top-logo-link">
+        <img src="imag/logoblanconukak.png" alt="Nukak Logo" class="top-logo-img">
     </a>
 
-    <!-- ===== INTRO ===== -->
-    <div class="container intro-container" id="intro-section">
-        <span class="deco-line"></span>
-        <p class="game-subtitle">Experiencia Interactiva</p>
-        <h1>Nukak: Cultura en Movimiento</h1>
-
-        <p class="intro">
-            Los Nukak son una comunidad indígena nómada del Amazonas colombiano.
-            Su cultura se basa en el movimiento constante por la selva, la caza, la recolección y una profunda conexión
-            con la naturaleza.
-        </p>
-
-        <div class="gold-divider"></div>
-
-        <p>
-            Este proyecto busca visibilizar su historia, costumbres y rutas de vida de forma interactiva, no desde el
-            conflicto, sino desde su identidad cultural viva.
-        </p>
-
-        <p class="project">
-            🎮 En esta experiencia interactiva vivirás un viaje como un joven Nukak, tomando decisiones ancestrales.
-            Además, exploramos un modelo de monetización educativa mediante contenido premium cultural.
-        </p>
-
-        <button class="start-btn" onclick="startGame()">Iniciar experiencia interactiva</button>
+    <!-- ===== BANDA SUPERIOR ===== -->
+    <div class="game-header-banner">
+        <h2>Experiencia Cultural Interactiva · Pueblo Nukak</h2>
     </div>
 
-    <!-- ===== JUEGO ===== -->
-    <div id="game-container" style="display: none;">
-        <div id="game">
-            <h1 id="title"></h1>
-            <p id="text"></p>
-            <div id="choices"></div>
-            <p id="coins">Nukak Coins: 0</p>
+    <!-- ===== CONTENIDO PRINCIPAL (Bento Grid) ===== -->
+    <div class="bento-grid">
+        <div class="main-content-area">
+            <!-- ===== INTRO ===== -->
+            <div class="intro-container" id="intro-section">
+                <span class="deco-line"></span>
+                <p class="game-subtitle">Experiencia Interactiva</p>
+                <h1>Nukak: <br>Cultura en Movimiento</h1>
+
+                <p class="intro">
+                    Los Nukak son una comunidad indígena nómada del Amazonas colombiano.
+                    Su cultura se basa en el movimiento constante por la selva, la caza, la recolección y una profunda conexión
+                    con la naturaleza.
+                </p>
+
+                <div class="gold-divider"></div>
+
+                <p>
+                    Este proyecto busca visibilizar su historia, costumbres y rutas de vida de forma interactiva, no desde el
+                    conflicto, sino desde su identidad cultural viva.
+                </p>
+
+                <p class="project">
+                    En esta experiencia interactiva vivirás un viaje como un joven Nukak, tomando decisiones ancestrales.
+                    Además, exploramos un modelo de monetización educativa mediante contenido premium cultural.
+                </p>
+
+                <button class="start-btn" onclick="startGame()">Iniciar experiencia interactiva</button>
+            </div>
+
+            <!-- ===== JUEGO ===== -->
+            <div id="game-container" style="display: none;">
+                <div id="game">
+                    <h1 id="title"></h1>
+                    <p id="text"></p>
+                    <div id="choices"></div>
+                    <p id="coins">Nukak Coins: 0</p>
+                    <div id="progressBar">
+                        <div id="progressFill"></div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div id="progressBar">
-            <div id="progressFill"></div>
-        </div>
+
+        <!-- ===== WIDGET LATERAL / REVISTA (Dentro del Grid) ===== -->
+        <a href="indexcompra.html" id="magazine-banner" class="side-ad-widget">
+            <span class="side-ad-label">Apoya el proyecto</span>
+            <div class="side-ad-image-container">
+                <img src="imag/portadarevista.jpg.jpeg" alt="Portada Revista Nukak" class="side-ad-img">
+            </div>
+            <div class="side-ad-content">
+                <h3>Revista Nukak</h3>
+                <p>Descubre más contenido exclusivo</p>
+                <span class="side-ad-btn">Leer ahora ▶</span>
+            </div>
+        </a>
     </div>
 
     <script src="game.js"></script>

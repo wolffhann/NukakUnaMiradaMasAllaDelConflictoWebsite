@@ -34,4 +34,27 @@ document.addEventListener('DOMContentLoaded', () => {
             slides[index].scrollIntoView({ behavior: 'smooth' });
         });
     });
+
+    // Carousel Logic
+    const track = document.getElementById('carouselTrack');
+    const prevBtn = document.querySelector('.prev-btn');
+    const nextBtn = document.querySelector('.next-btn');
+    
+    if (track && prevBtn && nextBtn) {
+        let currentIndex = 0;
+        const images = track.querySelectorAll('.carousel-img');
+        const updateCarousel = () => {
+            track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        };
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % images.length;
+            updateCarousel();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + images.length) % images.length;
+            updateCarousel();
+        });
+    }
 });

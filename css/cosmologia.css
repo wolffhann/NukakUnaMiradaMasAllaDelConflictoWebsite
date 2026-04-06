@@ -4,12 +4,13 @@
 :root {
     --color-bg: #523936;
     --color-text: #ffffff;
-    --color-accent: #ffae00; /* Adjusted accent to be more visible on brown */
-    
+    --color-accent: #ffae00;
+    /* Adjusted accent to be more visible on brown */
+
     --world-up: rgba(100, 200, 255, 0.2);
     --world-middle: rgba(30, 150, 80, 0.2);
     --world-down: rgba(150, 20, 20, 0.2);
-    
+
     --font-main: 'Montserrat', sans-serif;
     --transition-smooth: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -54,6 +55,12 @@ body {
     font-weight: 800;
     letter-spacing: 3px;
     text-transform: uppercase;
+}
+
+.nav-logo-img {
+    height: 90px;
+    width: auto;
+    object-fit: contain;
 }
 
 /* ===== COSMOS CONTAINER ===== */
@@ -137,7 +144,7 @@ body {
 
 .spirit-tag {
     padding: 8px 16px;
-    border: 1px solid rgba(255,255,255,0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
     border-radius: 50px;
     font-size: 0.8rem;
     text-transform: uppercase;
@@ -166,6 +173,13 @@ body {
     text-align: left;
 }
 
+.myth-box .text-content p {
+    font-size: 1.4rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: var(--color-text);
+}
+
 .myth-image {
     width: 100%;
     height: 600px;
@@ -173,6 +187,13 @@ body {
     border-radius: 20px;
     position: relative;
     overflow: hidden;
+}
+
+.myth-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .myth-image::after {
@@ -215,14 +236,44 @@ body {
 
 /* ===== ANIMATIONS ===== */
 @keyframes glowPulse {
-    0% { opacity: 0.4; transform: translate(-50%, -50%) scale(1); }
-    100% { opacity: 0.7; transform: translate(-50%, -50%) scale(1.1); }
+    0% {
+        opacity: 0.4;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    100% {
+        opacity: 0.7;
+        transform: translate(-50%, -50%) scale(1.1);
+    }
 }
 
 /* ===== RESPONSIVE ===== */
+.trascendencia-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    text-align: center;
+}
+
 @media (max-width: 768px) {
-    .world-section h2 { font-size: 3rem; letter-spacing: 8px; }
-    .world-content p { font-size: 1.1rem; }
-    .myth-box { grid-template-columns: 1fr; }
-    .myth-image { height: 300px; }
+    .world-section h2 {
+        font-size: 3rem;
+        letter-spacing: 8px;
+    }
+
+    .world-content p {
+        font-size: 1.1rem;
+    }
+
+    .myth-box {
+        grid-template-columns: 1fr;
+    }
+
+    .myth-image {
+        height: 300px;
+    }
+
+    .trascendencia-grid {
+        grid-template-columns: 1fr;
+    }
 }

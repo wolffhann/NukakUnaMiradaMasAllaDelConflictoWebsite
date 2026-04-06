@@ -1,22 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Territorios Nukak - Conexión Ancestral</title>
     <link rel="stylesheet" href="css/territorios.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
     <nav class="nav">
         <div class="nav-logo">
-            <a href="index.html">NUKAK</a>
-            <span class="logo-subtitle">Guardianes de la Selva</span>
+            <a href="index.html" style="display: inline-block; text-decoration: none;">
+                <img src="imag/Logorojo.png" alt="Logo Rojo" style="height: 70px; width: auto; object-fit: contain;">
+            </a>
         </div>
     </nav>
 
     <header class="hero">
         <h1>Territorios</h1>
         <p>Una mirada profunda a la relación indisoluble entre el pueblo Nukak y su hogar ancestral.</p>
+        <div class="scroll-indicator">
+            <i class="fa-solid fa-chevron-down" id="scrollBtn"></i>
+        </div>
     </header>
 
     <main class="content-section">
@@ -24,17 +33,20 @@
         <div class="section-grid">
             <div class="text-content">
                 <h2>Ubicación y Extensión</h2>
-                <p>Históricamente ocupaban la zona entre los ríos <strong>Guaviare e Inírida</strong>, en el actual departamento del Guaviare, extendiéndose hacia el sur del Vaupés.</p>
-                <p>Su territorio estaba compuesto por <strong>selva húmeda tropical</strong>, un ecosistema vibrante con ríos, caños, lagunas y zonas de <em>varzea</em> (inundables estacionalmente).</p>
+                <p>Históricamente ocupaban la zona entre los ríos <strong>Guaviare e Inírida</strong>, en el actual
+                    departamento del Guaviare, extendiéndose hacia el sur del Vaupés.</p>
+                <p>Su territorio estaba compuesto por <strong>selva húmeda tropical</strong>, un ecosistema vibrante con
+                    ríos, caños, lagunas y zonas de <em>varzea</em> (inundables estacionalmente).</p>
                 <ul class="highlight-list">
                     <li>Conocimiento preciso de rutas y zonas ancestrales.</li>
                     <li>Sistemas fluviales como arterias de vida.</li>
                     <li>Biodiversidad única en el corazón de la Amazonía.</li>
                 </ul>
-                <p>El área estaba dividida de forma no fija; no había “fronteras” rígidas, pero sí un conocimiento preciso de las rutas que pertenecían a cada clan.</p>
+                <p>El área estaba dividida de forma no fija; no había “fronteras” rígidas, pero sí un conocimiento
+                    preciso de las rutas que pertenecían a cada clan.</p>
             </div>
             <div class="image-wrapper">
-                <img src="imag/selvanukak.jpg" alt="Selva Nukak">
+                <img src="imag/nukakcaminando.jpg" alt="Selva Nukak">
             </div>
         </div>
 
@@ -42,13 +54,15 @@
         <div class="section-grid reverse">
             <div class="text-content">
                 <h2>Movilidad y Rotación del Uso</h2>
-                <p>Los Nukak no “ocupaban” el territorio de manera permanente, sino que lo recorrían cíclicamente. Este patrón les permitía aprovechar varias micro-ecologías.</p>
+                <p>Los Nukak no “ocupaban” el territorio de manera permanente, sino que lo recorrían cíclicamente. Este
+                    patrón les permitía aprovechar varias micro-ecologías.</p>
                 <ul class="highlight-list">
                     <li>Cambio de campamento cada 3 a 5 días para evitar el agotamiento de recursos.</li>
                     <li>Permitir la regeneración natural de la flora local.</li>
                     <li>Rutas circulares con retornos estratégicos tras meses o años.</li>
                 </ul>
-                <p>Esta sabiduría ancestral garantizaba que la fauna y flora se recuperaran completamente antes de su próximo regreso, manteniendo el equilibrio perfecto.</p>
+                <p>Esta sabiduría ancestral garantizaba que la fauna y flora se recuperaran completamente antes de su
+                    próximo regreso, manteniendo el equilibrio perfecto.</p>
             </div>
             <div class="image-wrapper">
                 <img src="imag/nukakcultura.jpg" alt="Cultura y Movilidad">
@@ -61,29 +75,62 @@
         <h2>Zonas de Uso Tradicional</h2>
         <div class="zones-grid">
             <div class="zone-card">
-                <h3>Riberas de ríos y caños</h3>
-                <p class="usage">Pesca, recolección de frutos acuáticos, transporte en canoas improvisadas.</p>
-                <p class="reason">Proximidad al agua, abundancia de peces y tortugas.</p>
+                <img src="imag/pecesnukak.jpeg" class="zone-bg-img" alt="Background">
+                <div class="zone-overlay"></div>
+                <div class="zone-text-content">
+                    <h3>Riberas de ríos y caños</h3>
+                    <div class="zone-details">
+                        <p class="usage">Pesca, recolección de frutos acuáticos, transporte en canoas improvisadas.</p>
+                        <p class="reason">Proximidad al agua, abundancia de peces y tortugas.</p>
+                    </div>
+                </div>
             </div>
             <div class="zone-card">
-                <h3>Bosque de tierra firme</h3>
-                <p class="usage">Caza de monos, aves, pecaríes; recolección de frutos como el milpeso, seje, canangucha.</p>
-                <p class="reason">Mayor biodiversidad y recursos todo el año.</p>
+                <img src="imag/mononuak.jpg" class="zone-bg-img" alt="Background">
+                <div class="zone-overlay"></div>
+                <div class="zone-text-content">
+                    <h3>Bosque de tierra firme</h3>
+                    <div class="zone-details">
+                        <p class="usage">Caza de monos, aves, pecaríes; recolección de frutos como el milpeso, seje,
+                            canangucha.</p>
+                        <p class="reason">Mayor biodiversidad y recursos todo el año.</p>
+                    </div>
+                </div>
             </div>
             <div class="zone-card">
-                <h3>Claros naturales</h3>
-                <p class="usage">Cultivos de pequeña escala (yuca brava, plátano, papaya, marañón).</p>
-                <p class="reason">Suelos más fértiles y soleados.</p>
+                <img src="imag/comidanukak.jpg" class="zone-bg-img" alt="Background">
+                <div class="zone-overlay"></div>
+                <div class="zone-text-content">
+                    <h3>Claros naturales</h3>
+                    <div class="zone-details">
+                        <p class="usage">Cultivos de pequeña escala (yuca brava, plátano, papaya, marañón).</p>
+                        <p class="reason">Suelos más fértiles y soleados.</p>
+                    </div>
+                </div>
             </div>
             <div class="zone-card">
-                <h3>Zonas de temporada</h3>
-                <p class="usage">Aprovechaban lugares con abundancia temporal, como floración de árboles o migración de animales.</p>
-                <p class="reason">Ajustaban rutas a ciclos ecológicos.</p>
+                <img src="imag/floranukak.webp" class="zone-bg-img" alt="Background">
+                <div class="zone-overlay"></div>
+                <div class="zone-text-content">
+                    <h3>Zonas de temporada</h3>
+                    <div class="zone-details">
+                        <p class="usage">Aprovechaban lugares con abundancia temporal, como floración de árboles o
+                            migración de animales.</p>
+                        <p class="reason">Ajustaban rutas a ciclos ecológicos.</p>
+                    </div>
+                </div>
             </div>
             <div class="zone-card">
-                <h3>Salados (salinas naturales)</h3>
-                <p class="usage">Sitios donde se reunían animales para consumir sales minerales, lo que facilitaba la caza.</p>
-                <p class="reason">Punto estratégico para obtener carne.</p>
+                <img src="imag/salinasnukak.webp" class="zone-bg-img" alt="Background">
+                <div class="zone-overlay"></div>
+                <div class="zone-text-content">
+                    <h3>Salados (salinas)</h3>
+                    <div class="zone-details">
+                        <p class="usage">Sitios donde se reunían animales para consumir sales minerales, lo que
+                            facilitaba la caza.</p>
+                        <p class="reason">Punto estratégico para obtener carne.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -97,23 +144,26 @@
                     <img src="imag/mapanukak.png" alt="Territorio Tradicional vs Actual">
                 </div>
                 <h3>Territorio tradicional y actual</h3>
-                <p>El mapa de 1978 refleja el territorio reconocido antes del desplazamiento masivo. Estudios posteriores indican desplazamientos forzados hacia la vega del río Guaviare y Tomachipán.</p>
+                <p>El mapa de 1978 refleja el territorio reconocido antes del desplazamiento masivo. Estudios
+                    posteriores indican desplazamientos forzados hacia la vega del río Guaviare y Tomachipán.</p>
                 <span class="source-tag">Source: ResearchGate</span>
             </div>
             <div class="map-item">
                 <div class="map-image">
-                    <img src="imag/colombia_indigenas_nukak.jpg" alt="Amenazas Actuales">
+                    <img src="imag/problematicsnukak.jpeg" alt="Amenazas Actuales">
                 </div>
                 <h3>Amenazas actuales</h3>
-                <p>Se evidencia la presencia de solicitudes mineras, cultivos de palma aceitera, coca y ganadería ilegal que rodean y amenazan la integridad del resguardo Nukak.</p>
+                <p>Se evidencia la presencia de solicitudes mineras, cultivos de palma aceitera, coca y ganadería ilegal
+                    que rodean y amenazan la integridad del resguardo Nukak.</p>
                 <span class="source-tag">Source: geoactivismo.org / Noticias ambientales</span>
             </div>
             <div class="map-item">
                 <div class="map-image">
-                    <img src="imag/Mapa_de_Colombia_(relieve).svg" alt="Función del Mapa">
+                    <img src="imag/mapaguaviare.png" alt="Función del Mapa">
                 </div>
                 <h3>Función y valor del mapa</h3>
-                <p>Las cartografías son instrumentos de reclamo y protección jurídica. Representan el uso del suelo, rutas de desplazamiento y planes de salvaguarda esenciales.</p>
+                <p>Las cartografías son instrumentos de reclamo y protección jurídica. Representan el uso del suelo,
+                    rutas de desplazamiento y planes de salvaguarda esenciales.</p>
                 <span class="source-tag">Source: geoactivismo.org / Scribd</span>
             </div>
         </div>
@@ -121,8 +171,20 @@
 
     <footer style="padding: 4rem; text-align: center; background-color: var(--color-primary); color: white;">
         <p>&copy; 2026 Proyecto Nukak - Una Mirada Más Allá del Conflicto</p>
-        <a href="index.html" style="color: white; text-decoration: underline; margin-top: 1rem; display: block;">Volver al Inicio</a>
+        <a href="index.html" style="color: white; text-decoration: underline; margin-top: 1rem; display: block;">Volver
+            al Inicio</a>
     </footer>
+
+    <!-- Audio de fondo -->
+    <audio id="bgMusic" src="AmbientNukak.mp3" loop></audio>
+
+    <!-- Botón de control de audio -->
+    <div class="audio-control-container">
+        <span class="audio-hintText">Acompaña tu ruta con los sonidos</span>
+        <button id="audioToggleBtn" class="audio-toggle-btn" title="Reproducir/Pausar música">
+            <i class="fa-solid fa-play" id="audioIcon"></i>
+        </button>
+    </div>
 
     <script>
         // Immersive reveal on scroll
@@ -142,6 +204,27 @@
             section.style.transition = 'all 1s ease-out';
             observer.observe(section);
         });
+
+        // Script del control de audio
+        var audioToggleBtn = document.getElementById('audioToggleBtn');
+        var audioIcon = document.getElementById('audioIcon');
+        var audio = document.getElementById('bgMusic');
+
+        audioToggleBtn.addEventListener('click', function() {
+            if (audio.paused) {
+                audio.play().then(function() {
+                    audioIcon.classList.remove('fa-play');
+                    audioIcon.classList.add('fa-pause');
+                }).catch(function(error) {
+                    console.log("Audio play failed:", error);
+                });
+            } else {
+                audio.pause();
+                audioIcon.classList.remove('fa-pause');
+                audioIcon.classList.add('fa-play');
+            }
+        });
     </script>
 </body>
+
 </html>

@@ -174,33 +174,39 @@ document.querySelectorAll('.thumb').forEach((thumb, i) => {
     const img = document.getElementById('main-gallery-img');
     const lens = document.getElementById('zoom-lens');
     const result = document.getElementById('zoom-result');
-    const ZOOM = 2.5;
-    const LENS_W = 130;
-    const LENS_H = 130;
+    
+    // Configuración ajustable
+    const ZOOM = 2.4; 
 
     function moveLens(e) {
+        if (!img.complete) return; // Esperar a que cargue
+        
         const rect = gallery.getBoundingClientRect();
         const clientX = e.touches ? e.touches[0].clientX : e.clientX;
         const clientY = e.touches ? e.touches[0].clientY : e.clientY;
-        let x = clientX - rect.left - LENS_W / 2;
-        let y = clientY - rect.top - LENS_H / 2;
-        x = Math.max(0, Math.min(x, rect.width - LENS_W));
-        y = Math.max(0, Math.min(y, rect.height - LENS_H));
+        
+        let x = clientX - rect.left - (lens.offsetWidth / 2);
+        let y = clientY - rect.top - (lens.offsetHeight / 2);
+        
+        // Limitar movimiento dentro de la imagen
+        x = Math.max(0, Math.min(x, rect.width - lens.offsetWidth));
+        y = Math.max(0, Math.min(y, rect.height - lens.offsetHeight));
+        
         lens.style.left = x + 'px';
         lens.style.top = y + 'px';
-        lens.style.width = LENS_W + 'px';
-        lens.style.height = LENS_H + 'px';
 
-        const resultW = result.offsetWidth;
-        const resultH = result.offsetHeight;
-        const bgX = -((x / (rect.width - LENS_W)) * (img.naturalWidth * ZOOM - resultW));
-        const bgY = -((y / (rect.height - LENS_H)) * (img.naturalHeight * ZOOM - resultH));
-        result.style.backgroundImage = `url(${img.src})`;
-        result.style.backgroundSize = `${img.naturalWidth * ZOOM}px ${img.naturalHeight * ZOOM}px`;
-        result.style.backgroundPosition = `${bgX}px ${bgY}px`;
+        // Calcular posición del fondo
+        // Relación: (posicion_lente / ancho_total_contenedor) * (ancho_total_imagen_zoom - ancho_ventana_resultado)
+        const fx = (x / (rect.width - lens.offsetWidth)) * 100;
+        const fy = (y / (rect.height - lens.offsetHeight)) * 100;
+        
+        result.style.backgroundImage = `url('${img.src}')`;
+        result.style.backgroundSize = `${rect.width * ZOOM}px auto`;
+        result.style.backgroundPosition = `${fx}% ${fy}%`;
     }
 
     gallery.addEventListener('mousemove', moveLens);
+    gallery.addEventListener('touchmove', moveLens, { passive: false });
 })();
 
 /* ---------- STOCK BAR ---------- */

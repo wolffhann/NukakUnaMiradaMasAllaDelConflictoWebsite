@@ -1,256 +1,118 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ecos de la Selva | La Música Nukak</title>
-    <meta name="description" content="Un viaje sonoro a través de la tradición musical del pueblo Nukak">
+    <title>Sonidos y Música | Los Nukak</title>
     <link rel="stylesheet" href="css/musica.css">
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
 </head>
-
 <body>
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
-
-    <!-- Scroll Progress Indicator -->
-    <div class="scroll-progress"></div>
 
     <!-- Navigation -->
     <nav class="nav">
-        <div class="nav-logo">
-            <a href="index.html" style="text-decoration:none;"><span class="logo-text">Nukak</span></a>
-            <span class="logo-subtitle">Ecos de la Selva</span>
-        </div>
+        <a href="index.html" class="logo-text">
+            <img src="imag/logoblanconukak.png" alt="Nukak Logo" class="nav-logo-img">
+        </a>
         <div class="nav-menu">
-            <span class="nav-item">Escuchar</span>
+            <a href="index.html" class="nav-item">Inicio</a>
+            <a href="game.html" class="nav-item">Juego</a>
+            <a href="#" class="nav-item">Cultura</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-background">
-            <img src="imag/colombia_indigenas_nukak.jpg" alt="Pueblo Nukak" class="hero-image">
-            <div class="hero-overlay"></div>
-        </div>
+    <header class="hero">
         <div class="hero-content">
-            <h1 class="hero-title">
-                <span class="title-line">Ecos de</span>
-                <span class="title-line">la Selva</span>
-            </h1>
-            <p class="hero-subtitle">Donde cada sonido cuenta una historia ancestral</p>
+            <h1 class="hero-title">Sonidos y Música</h1>
+            <p class="hero-subtitle">Lo real y documentado del pueblo Nukak</p>
         </div>
-        <div class="scroll-indicator">
-            <span class="scroll-text">Descubre</span>
-            <div class="scroll-line"></div>
-        </div>
-    </section>
+        
+        <!-- Animated Notes -->
+        <img src="imag/nota1.png" class="floating-note note-1" alt="nota">
+        <img src="imag/nota2.png" class="floating-note note-2" alt="nota">
+        <img src="imag/nota3.png" class="floating-note note-3" alt="nota">
+        <img src="imag/nota4.png" class="floating-note note-4" alt="nota">
+        <img src="imag/nota5.png" class="floating-note note-5" alt="nota">
+        <img src="imag/nota6.png" class="floating-note note-6" alt="nota">
+        <img src="imag/nota7.png" class="floating-note note-7" alt="nota">
+        <img src="imag/nota8.png" class="floating-note note-8" alt="nota">
+        <img src="imag/nota9.png" class="floating-note note-9" alt="nota">
+        <img src="imag/nota10.png" class="floating-note note-10" alt="nota">
+        <img src="imag/nota11.png" class="floating-note note-11" alt="nota">
+    </header>
 
     <!-- Intro Section -->
     <section class="section intro-section">
         <div class="container">
-            <div class="intro-content">
-                <h2 class="section-title reveal-text">
-                    En el corazón del Amazonas,<br>
-                    la música es más que melodía
-                </h2>
-                <p class="intro-text reveal-text">
-                    Los Nukak, pueblo nómada de la Amazonía colombiana, han preservado durante siglos
-                    una tradición musical que trasciende el entretenimiento. Sus instrumentos no solo
-                    producen sonidos: tejen conexiones entre el mundo visible y el espiritual,
-                    entre el pasado y el presente.
-                </p>
-                <p class="intro-text reveal-text">
-                    Esta es una ventana a ese universo sonoro, un testimonio de cómo la música
-                    puede ser lenguaje, ritual, medicina y memoria.
-                </p>
-            </div>
+            <h2 class="section-title">El Paisaje Sonoro</h2>
+            <p class="intro-text">
+                La música de los Nukak no es un espectáculo, sino una extensión de su vida nómada. 
+                Nace de lo más esencial: la voz, el cuerpo y el diálogo constante con la selva.
+            </p>
         </div>
     </section>
 
-    <!-- Instruments Section 1: Flautas -->
-    <section class="section instrument-section">
-        <div class="instrument-visual" data-instrument="flute">
-            <div class="instrument-image zoom-image"></div>
-            <div class="instrument-pattern"></div>
+    <!-- Section 1: Canto Colectivo (Extremo Izquierdo) -->
+    <section class="instrument-section solid-dark">
+        <div class="instrument-visual">
+            <div class="instrument-image" style="background-image: url('imag/musicanukak.jpg');"></div>
         </div>
         <div class="instrument-content">
             <span class="instrument-number">01</span>
-            <h3 class="instrument-name">Wãrrã</h3>
-            <h4 class="instrument-subtitle">La Flauta que Habla con los Pájaros</h4>
+            <h3 class="instrument-name">Canto Vocal</h3>
             <p class="instrument-description">
-                Tallada pacientemente en cañas de bambú, la wãrrã es más que un instrumento:
-                es un puente entre mundos. Al amanecer, sus notas imitan el canto de las aves,
-                creando un diálogo entre el músico y la selva.
+                La forma fundamental de su música es el canto colectivo. Los Nukak cantan en grupo, utilizando
+                repeticiones y ritmos naturales ligados a actividades cotidianas y sociales.
             </p>
-            <p class="instrument-description">
-                Se dice que quienes la tocan no solo hacen música, sino que piden permiso
-                a los espíritus del bosque antes de cada cacería, honrando el equilibrio
-                sagrado entre tomar y dar.
-            </p>
-            <div class="sound-wave">
-                <span></span><span></span><span></span><span></span><span></span>
-            </div>
         </div>
     </section>
 
-    <!-- Instruments Section 2: Tambor -->
-    <section class="section instrument-section reverse">
-        <div class="instrument-visual" data-instrument="drum">
-            <div class="instrument-image zoom-image"></div>
-            <div class="instrument-pattern"></div>
+    <!-- Section 2: Sonidos del Cuerpo (Extremo Derecho) -->
+    <section class="instrument-section reverse solid-accent">
+        <div class="instrument-visual">
+            <div class="instrument-image" style="background-image: url('imag/musicanukak2.jpg');"></div>
         </div>
         <div class="instrument-content">
             <span class="instrument-number">02</span>
-            <h3 class="instrument-name">Mẽẽ</h3>
-            <h4 class="instrument-subtitle">El Tambor que Convoca</h4>
+            <h3 class="instrument-name">Percusión Corporal</h3>
             <p class="instrument-description">
-                Excavado del tronco de la ceiba, árbol sagrado de la Amazonía, el mẽẽ
-                lleva en su madera la memoria de décadas. Su sonido grave y profundo
-                puede escucharse a kilómetros de distancia.
+                El ritmo nace de forma orgánica a través de palmas y golpes suaves sobre el cuerpo. 
+                Simples movimientos que integran la sonoridad en la vida diaria.
             </p>
-            <p class="instrument-description">
-                Durante las ceremonias del chontaduro, cuando los frutos están maduros,
-                el tambor llama a los clanes dispersos. Su ritmo marca el compás de danzas
-                que se han repetido por generaciones, manteniendo viva la identidad colectiva.
-            </p>
-            <div class="sound-wave">
-                <span></span><span></span><span></span><span></span><span></span>
-            </div>
         </div>
     </section>
 
-    <!-- Instruments Section 3: Sonajeros -->
-    <section class="section instrument-section">
-        <div class="instrument-visual" data-instrument="rattle">
-            <div class="instrument-image zoom-image"></div>
-            <div class="instrument-pattern"></div>
+    <!-- Section 3: Imitación de la Naturaleza (Extremo Izquierdo) -->
+    <section class="instrument-section solid-dark">
+        <div class="instrument-visual">
+            <div class="instrument-image" style="background-image: url('https://img.youtube.com/vi/JRX_tdDM89s/maxresdefault.jpg');"></div>
         </div>
         <div class="instrument-content">
             <span class="instrument-number">03</span>
-            <h3 class="instrument-name">Jep Jep</h3>
-            <h4 class="instrument-subtitle">Los Sonajeros del Trance</h4>
+            <h3 class="instrument-name">Ecos Naturales</h3>
             <p class="instrument-description">
-                Calabazas secas llenas de semillas, atadas con fibras naturales a tobillos
-                y muñecas. Cada movimiento del chamán durante los rituales crea un sonido
-                rítmico y envolvente.
+                Imitan con maestría los cantos de las aves, los sonidos de los animales y los ritmos que evocan el viento. 
+                Es una mimesis vital para la caza y un lenguaje espiritual con la selva.
             </p>
-            <p class="instrument-description">
-                El jep jep acompaña los viajes espirituales, esos momentos donde la frontera
-                entre lo terrenal y lo místico se difumina. Su sonido constante guía al
-                chamán de vuelta al mundo físico.
+        </div>
+    </section>
+
+    <!-- Section 4: Objetos Naturales -->
+    <section class="section footer-section texture-bg">
+        <div class="container" style="text-align: center;">
+            <h2 class="section-title">Instrumentos Básicos</h2>
+            <p class="intro-text">
+                Como son nómadas, no acumulan objetos. Usan lo que la selva les da: madera, semillas y troncos. 
+                Sus instrumentos son simples, portátiles y muchas veces efímeros.
             </p>
-            <div class="sound-wave">
-                <span></span><span></span><span></span><span></span><span></span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Ritual Section -->
-    <section class="section ritual-section">
-        <div class="container-wide">
-            <div class="ritual-content">
-                <h2 class="section-title-large reveal-text">
-                    El Ritual del Chontaduro
-                </h2>
-                <p class="ritual-intro reveal-text">
-                    Una vez al año, cuando la palma de chontaduro da sus frutos,
-                    la música transforma la selva en un espacio sagrado.
-                </p>
-                <div class="ritual-grid">
-                    <div class="ritual-block">
-                        <div class="ritual-icon-wrapper">
-                            <span class="ritual-icon">🌙</span>
-                        </div>
-                        <h4>La Convocatoria</h4>
-                        <p>
-                            El tambor resuena bajo la luna llena. Familias que han estado
-                            separadas durante meses comienzan a converger hacia un punto
-                            de encuentro ancestral.
-                        </p>
-                    </div>
-                    <div class="ritual-block">
-                        <div class="ritual-icon-wrapper">
-                            <span class="ritual-icon">🎭</span>
-                        </div>
-                        <h4>La Celebración</h4>
-                        <p>
-                            Cuerpos pintados con achiote, coronas de hojas frescas.
-                            La música no cesa desde el atardecer hasta el amanecer,
-                            tejiendo lazos entre generaciones.
-                        </p>
-                    </div>
-                    <div class="ritual-block">
-                        <div class="ritual-icon-wrapper">
-                            <span class="ritual-icon">✨</span>
-                        </div>
-                        <h4>La Trascendencia</h4>
-                        <p>
-                            No es solo una fiesta. Es renovación espiritual, transmisión
-                            de conocimiento, reafirmación de identidad. La música es el
-                            hilo que todo lo une.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Philosophy Section -->
-    <section class="section philosophy-section">
-        <div class="container">
-            <div class="philosophy-content">
-                <div class="quote-mark">"</div>
-                <blockquote class="philosophy-quote reveal-text">
-                    La selva tiene su propio ritmo.<br>
-                    Quienes aprenden a escucharlo,<br>
-                    nunca caminan solos.
-                </blockquote>
-                <p class="philosophy-note">
-                    Reflexión sobre la cosmovisión musical Nukak
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Closing Section -->
-    <section class="section closing-section">
-        <div class="container">
-            <div class="closing-content">
-                <h2 class="section-title reveal-text">
-                    Más que sonidos
-                </h2>
-                <p class="closing-text reveal-text">
-                    Cada nota que emerge de estos instrumentos lleva consigo siglos de sabiduría.
-                    No son melodías creadas para el oído moderno, sino lenguajes ancestrales
-                    que hablan de respeto, equilibrio y conexión profunda con la naturaleza.
-                </p>
-                <p class="closing-text reveal-text">
-                    En un mundo que avanza rápidamente, la música Nukak nos recuerda que
-                    hay formas de comunicación que trascienden las palabras, que hay ritmos
-                    más antiguos que cualquier metrónomo.
-                </p>
-                <p class="closing-text reveal-text">
-                    Escuchar es el primer paso para comprender.<br>
-                    Comprender es el primer paso para preservar.
-                </p>
-            </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="footer-content">
-            <p>Este proyecto busca honrar y visibilizar la riqueza cultural del pueblo Nukak Makú</p>
-            <p class="footer-note">Contenido creado con respeto y admiración por su legado ancestral</p>
-            <p class="footer-year">2026</p>
-        </div>
+        <p>Pueblo Indígena Nukak - Amazonia Colombiana</p>
+        <p>&copy; 2026 Preservación Cultural</p>
     </footer>
 
-    <script src="js/app.js"></script>
 </body>
-
 </html>
